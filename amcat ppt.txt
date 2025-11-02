@@ -1,0 +1,16 @@
+I did an Exploratory Data Analysis project on the AMCAT dataset, which includes details about engineering graduates — their skills, education, and salaries.
+
+My main goal was to find out what factors actually affect salary levels. I cleaned the data using Pandas and NumPy, then used Matplotlib and Seaborn to visualize trends. I also applied some statistical tests using SciPy to support my insights.
+
+From the analysis, I found that technical specializations like Computer Science and IT usually offer higher salaries, while GPA alone doesn’t strongly predict salary. There’s also a clear link between gender and specialization — male students are more common in technical fields.
+
+Overall, this project helped me improve my data handling, visualization, and analytical thinking skills, and taught me how to use data to support real-world findings.
+
+
+
+
+
+I worked on an Exploratory Data Analysis project using the AMCAT dataset, which contains details about engineering graduates’ employability and salaries.
+My goal was to identify the key factors that influence salary levels — such as education, specialization, experience, and gender.
+I used Python libraries like Pandas, NumPy, Matplotlib, Seaborn, and SciPy for data cleaning, visualization, and statistical testing.
+I found that technical fields like Computer Science and IT tend to offer higher salaries, and that gender and specialization choices are strongly related.
